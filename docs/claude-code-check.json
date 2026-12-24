@@ -1,0 +1,45 @@
+{
+  "claude_code": "2.1.358 (Claude Code)",
+  "agreement": {
+    "compared": 3220,
+    "same": 3196,
+    "permfit_stricter": [
+      "['Bash(npm test *)']  echo $((1+2))",
+      "['Bash(npm test *)']  npm test 'unclosed",
+      "['Bash(npm test:*)', 'Bash(git commit *)']  echo $((1+2))",
+      "['Bash(npm test:*)', 'Bash(git commit *)']  npm test 'unclosed",
+      "['Bash(npm *)', 'Bash(git *)']  echo $((1+2))",
+      "['Bash(npm *)', 'Bash(git *)']  npm test 'unclosed",
+      "['Bash(npm*)']  echo $((1+2))",
+      "['Bash(npm*)']  npm test 'unclosed",
+      "['Bash(* --version)', 'Bash(npm run build)']  echo $((1+2))",
+      "['Bash(python3 *)', 'Bash(find *)', 'Bash(watch *)', 'Bash(setsid *)', 'Bash(flock *)', 'Bash(ionice *)']  echo $((1+2))",
+      "['Bash(python3 scripts/a.py *)', 'Bash(python3 -m pytest *)', 'Bash(curl http://localhost/x)', 'Bash(rm -r dist)', 'Bash(docker compose up *)']  echo $((1+2))",
+      "['Bash(find . -name a.ts -delete)', 'Bash(watch npm test)', 'Bash(npm test)']  npm test > /dev/null",
+      "['Bash(find . -name a.ts -delete)', 'Bash(watch npm test)', 'Bash(npm test)']  echo $((1+2))",
+      "['Bash(git push origin main)', 'Bash(git stash *)', 'Bash(npm run test *)', 'Bash(./scripts/run.sh *)']  echo $((1+2))",
+      "['Bash(env *)', 'Bash(sudo *)', 'Bash(xargs *)', 'Bash(bash *)', 'Bash(sh *)']  xargs npm test",
+      "['Bash(env *)', 'Bash(sudo *)', 'Bash(xargs *)', 'Bash(bash *)', 'Bash(sh *)']  echo $((1+2))",
+      "['Edit']  echo $((1+2))",
+      "['Edit(*)']  echo $((1+2))",
+      "['Write']  echo $((1+2))",
+      "['Write(*)']  echo $((1+2))",
+      "['Edit(src/**)']  echo $((1+2))",
+      "['Edit(/src/**)', 'Write(docs/**)']  echo $((1+2))",
+      "['Edit(*.md)']  echo $((1+2))",
+      "[]  echo $((1+2))"
+    ],
+    "permfit_looser": [],
+    "no_answer": []
+  },
+  "tightening": {
+    "rule_sets": 21,
+    "commands_checked": 5028,
+    "predicted": 3630,
+    "predicted_same": 3630,
+    "predicted_looser": [],
+    "newly_approved": [],
+    "approved_before": 2041,
+    "approved_after": 1235
+  }
+}
