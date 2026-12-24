@@ -13,7 +13,7 @@ PermFit reads the sessions already on your disk, sees which rules you really use
 
 ## Quick start
 
-You need Python 3.10 or newer and [uv](https://docs.astral.sh/uv/). Nothing is installed permanently.
+You need Python 3.10 or newer and [uv](https://docs.astral.sh/uv/). These two commands install nothing permanently.
 
 ```bash
 # See it on a made-up project
@@ -24,11 +24,11 @@ cd your-project
 uvx --from git+https://github.com/jogendra-india/permfit permfit
 ```
 
-Without uv: `pip install git+https://github.com/jogendra-india/permfit`, then `permfit`.
-
-When you like what you see:
+When you like what you see, install it and apply the change:
 
 ```bash
+uv tool install git+https://github.com/jogendra-india/permfit   # or pip install
+
 permfit apply    # shows the change, asks, keeps a backup, then writes
 permfit undo     # puts the old settings back
 ```
