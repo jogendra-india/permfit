@@ -111,7 +111,7 @@ One study of [152,081 public permission files](https://xtrace.ai/blog/coding-age
 ```bash
 git clone https://github.com/jogendra-india/permfit && cd permfit
 python -m venv .venv && . .venv/bin/activate
-pip install -e . --group dev
+pip install -U pip && pip install -e . --group dev
 pytest                                       # tests
 ruff check .                                 # lint
 python scripts/check_against_claude_code.py  # needs Claude Code installed
